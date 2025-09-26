@@ -1,0 +1,15 @@
+.product img{
+  width: 200px;
+  height: 200px;
+}
+.product h4{
+  font-size: 16px;
+}
+
+.product p{
+  font-size: 12px;
+}
+
+Link{
+  color: black;
+}
