@@ -30,7 +30,7 @@ const Ecommerce = () => {
 
 
   // console.log(products);
-  console.log(filteredProducts);
+  console.log(products);
   
   
   useEffect(()=>{
